@@ -1,0 +1,30 @@
+@import './styles/global.css';
+@import './styles/layout.css';
+@import './styles/animations.css';
+
+html,
+body,
+main,
+.page_,
+.page {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+main::-webkit-scrollbar,
+.page_::-webkit-scrollbar,
+.page::-webkit-scrollbar {
+  display: none;
+}
+
+#wo-ga {
+  -ms-overflow-style: none;
+  overflow: hidden;
+  scrollbar-width: none;
+}
+
+#wo-ga::-webkit-scrollbar {
+  display: none;
+}
